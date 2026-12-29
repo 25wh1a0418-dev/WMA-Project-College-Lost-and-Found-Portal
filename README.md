@@ -28,3 +28,5 @@ HTML, CSS, JavaScript, Bootstrap, Node.js, SQLite
 - Week 14 - Final project demonstration
 ## Project Status
 Under Development
+## Design Document
+https://drive.google.com/file/d/11SzVM4kwi8GJz3MBbcSjo84dakAalgP9/view?usp=drive_link
